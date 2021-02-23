@@ -17,4 +17,4 @@ The actual available tags are the following:
 **Newline**  
 `<nl ;>`
 
-Check out `examples/page.pml` in the browser folder to see an example.
+Check out [examples/page.pml](https://github.com/plopez01/proBrws/blob/main/browser/examples/page.pml) in the browser folder to see an example.
