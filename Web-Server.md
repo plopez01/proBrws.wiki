@@ -9,6 +9,7 @@ The server will output it's status and logs in the interface, there are some com
 - `version` Displays the current server version.
 - `port` Displays the server running port.
 - `blacklist` Displays the current blacklisted IP's.
+- `stop` Stops the server ;).
 - *More commands are coming in the future...*
 
 ### Configuration
