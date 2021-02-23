@@ -12,7 +12,7 @@ The actual available tags are the following:
 `<text Sample Text;X;Y>` X and Y are optional margin parameters.
 
 **Image**  
-`<img src;X;Y>` src is the path to the image, X and Y are optional margin parameters.
+`<img src;X;Y;SCALE>` src is the path to the image, X and Y are optional margin parameters.
 
 **Newline**  
 `<nl ;>`
