@@ -17,4 +17,4 @@ The actual available tags are the following:
 **Newline**  
 `<nl ;>`
 
-Check out `page.pml` in the browser folder to see an example.
+Check out `examples/page.pml` in the browser folder to see an example.
