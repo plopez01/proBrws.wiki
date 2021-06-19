@@ -6,7 +6,7 @@ The actual available tags are the following:
 `<background R;G;B>` R, G, B going from 0 to 255.
 
 **Global Margin**  
-`<magrin X;Y>` X, Y in px.
+`<margin X;Y>` X, Y in px.
 
 **Text**  
 `<text Sample Text;X;Y>` X and Y are optional margin parameters.
